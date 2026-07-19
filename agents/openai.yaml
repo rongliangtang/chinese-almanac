@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chinese Almanac"
+  short_description: "Query Chinese lunar dates, BaZi, and Huangli"
+  default_prompt: "Use $chinese-almanac to query a date and explain its lunar calendar, BaZi, and Huangli results with source comparisons."
